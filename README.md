@@ -1,44 +1,38 @@
-<img src="./assets/profile.jpg" width="150" align="right" alt="Batuhan Ciftci" />
+<img src="./assets/profile.jpg" width="144" align="right" alt="Batuhan Ciftci" />
 
 # Batuhan Ciftci
 
-**Java consultant at FreshMinds. Currently on assignment at EDSN.**
+**Software Engineer · Consultant at FreshMinds (assigned to EDSN) · Creator of OpenXCloud**
 
-I work as a consultant, a freelancer, and on personal and hobby projects. Across those contexts I have built Java and Kotlin backends, PHP and .NET systems, React/Vue/Nuxt/Astro frontends, relational and document databases, Kafka event flows, and cloud-native platforms. Most client work is private; some personal projects are public.
+I build production backend systems in Java and Kotlin, native C++17 apps for smart TVs, and end-to-end web and mobile platforms for clients. Most commercial work is private; flagship systems work is open source.
+
+## Featured Open Source
+
+- **[OpenXCloud](https://github.com/batjeciftci/openxcloud)** (C++17, WebRTC, H.264/Opus, SDL2, OpenSSL)
+  Native Xbox Cloud Gaming and Remote Play client built for constrained smart TVs and streaming hardware without Chromium bloat. Ships from a single hexagonal C++17 core to **LG webOS 3.5+** (ARMv7 IPK, NDL/SS4S), **Samsung Tizen 5.5+** (WASM WGT, EMSS), and **Android / Android TV 5.0-16** (NDK AMediaCodec universal 3-ABI APK), backed by containerized cross-builds, deterministic host tests, and automated headless E2E checks.
 
 ## Experience
 
-- **Consultant at FreshMinds** (2025 to present), assigned to Energie Data Services Nederland (EDSN). Java, Kotlin, and Spring Boot backend work.
-- **Software Engineer at Politie Nederland** (2023 to 2025). Java and Spring applications, REST APIs, testing, and internal tooling.
-- **Freelance software engineer.** Client platforms across healthcare, construction, retail, automotive, and hospitality. PHP, .NET, TypeScript, databases, and cloud infrastructure.
-- **Personal and hobby projects.** Android TV signage, AI DevOps tooling, Flutter UI work, Chrome extensions, and developer workflow experiments.
+- **Software Consultant, FreshMinds** (2025 to present), on assignment at **Energie Data Services Nederland (EDSN):** Java, Kotlin, and Spring Boot backend engineering for Dutch energy-sector data infrastructure.
+- **Software Engineer, Politie Nederland** (2023 to 2025): Java and Spring applications, REST APIs, automated testing, and internal engineering tooling.
+- **Independent / Freelance Software Engineer:** Production platforms delivered end to end across healthcare, retail, construction, automotive, and hospitality (Kotlin/Spring, .NET, PHP, TypeScript, relational and document databases, and cloud deployments).
 
-## Selected projects
+## Selected Systems & Client Work
 
-- **Multi-tenant ordering platform (client):** Kotlin and Spring Boot API, Spring Modulith, React and Tauri POS, Nuxt storefront, PostgreSQL, Docker Swarm.
-- **Offline-first Android TV signage (personal):** Kotlin Android app, Preact UI, Cloudflare Worker for release delivery.
-- **Headless web platforms (client):** Nuxt and Astro, Sanity, Tailwind CSS, and Cloudflare Workers.
-- **AI DevOps gateway (personal):** Python, Codex CLI, GitLab MCP, python-telegram-bot, and Telegram automation.
-- **.NET and Angular systems (client and legacy):** C# services, SQL Server, Angular admin, and Kubernetes deployment.
+- **Multi-tenant ordering & POS platform (client):** Kotlin and Spring Boot (Spring Modulith), React/Tauri POS desktop client, Nuxt storefront, PostgreSQL, Docker Swarm.
+- **Headless web platforms (client):** Nuxt and Astro frontends, Sanity CMS, Tailwind CSS, deployed on Cloudflare Workers and Pages.
+- **Offline-first Android TV signage (personal):** Kotlin Android TV app, Preact management UI, Cloudflare Worker release delivery.
+- **Multi-agent DevOps & workflow tooling (personal):** Autonomous agent orchestration, GitLab/GitHub automation, MCP integrations, and Python/Telegram control gateways.
 
-## Stack
+## Core Stack
 
-- **Languages:** Java, Kotlin, TypeScript, JavaScript, C#, PHP, Python, SQL, Shell
-- **Backend:** Spring Boot, Spring Modulith, .NET, ASP.NET, Hono, Fastify, Node.js, REST, GraphQL
-- **Frontend:** React, Vue, Nuxt, Astro, Preact, Angular, Tailwind CSS, Vite, Tauri, Three.js
-- **Mobile and TV:** Android (Kotlin), Kotlin Multiplatform, Compose Multiplatform, Ktor, .NET MAUI, Flutter, Ionic, Android TV
-- **Data:** PostgreSQL, MariaDB, SQL Server, MongoDB, SQLite, MinIO, Flyway, Kysely, SQLDelight
-- **Eventing:** Apache Kafka
-- **Platform and cloud:** Kubernetes, Argo CD, Kustomize, Docker, Docker Swarm, Podman, Cloudflare Workers, Cloudflare Pages, Hetzner Cloud, GitLab CI, GitHub Actions, Caddy
-- **CMS and content:** Sanity, Portable Text
-- **AI and automation:** Codex, Claude Code, GitLab MCP, Telegram bots, Puppeteer
-- **Testing:** JUnit, Testcontainers, Vitest, Playwright, pytest
-- **Legacy:** NestJS, VB.NET, ASP.NET Web Forms
+- **Backend & Distributed:** Java, Kotlin, Spring Boot, Spring Modulith, Apache Kafka, C#/.NET, TypeScript/Node.js (Hono, Fastify), REST, GraphQL, PostgreSQL, SQL Server, MongoDB, SQLite
+- **Native, Mobile & TV:** C++17, WebRTC, SDL2, OpenSSL, Android (Kotlin & NDK), LG webOS, Samsung Tizen (WASM), Kotlin/Compose Multiplatform, Tauri
+- **Frontend:** React, Vue, Nuxt, Astro, Preact, Angular, Tailwind CSS, Vite, Sanity CMS
+- **Cloud, DevOps & Quality:** Kubernetes, Argo CD, Docker, Podman, Cloudflare Workers, Hetzner Cloud, GitHub Actions, GitLab CI, JUnit, Testcontainers, Playwright, Vitest, pytest
 
-## Background
+## Education & Links
 
-Avans Hogeschool (2023 to 2025).
+Avans Hogeschool (2023 to 2025)
 
-## Elsewhere
-
-[GitLab](https://gitlab.com/batjeciftci) · [LinkedIn](https://www.linkedin.com/in/batuhan-ciftci-452bb8143/) · [GitHub](https://github.com/batjeciftci)
+[LinkedIn](https://www.linkedin.com/in/batuhan-ciftci-452bb8143/) · [GitHub](https://github.com/batjeciftci) · [GitLab](https://gitlab.com/batjeciftci)
