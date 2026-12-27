@@ -2,7 +2,7 @@
 
 <img src="./assets/profile.jpg" width="136" align="right" alt="Batuhan Ciftci" />
 
-**DevOps Engineer & Consultant · FreshMinds (assigned to EDSN) · Backend & Cloud Architecture · Creator of OpenXCloud**
+**Software Consultant at FreshMinds · DevOps Engineer at EDSN · Backend & Cloud Architecture · Creator of OpenXCloud**
 
 ![CKAD Certified](https://img.shields.io/badge/CKAD-Certified_Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![DevOps Certified](https://img.shields.io/badge/DevOps-Certified-24292F?style=flat-square) [![OpenXCloud](https://img.shields.io/github/stars/batjeciftci/openxcloud?style=flat-square&label=OpenXCloud&logo=github&color=107C10)](https://github.com/batjeciftci/openxcloud) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Batuhan_Ciftci-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/batuhan-ciftci-452bb8143/)
 
@@ -17,7 +17,7 @@ I architect and build event-driven backend systems in Java and Kotlin, cloud-nat
 
 ## Experience
 
-- **DevOps Engineer (Consultant), FreshMinds** (2025 to present), on assignment at **Energie Data Services Nederland (EDSN):** Java, Kotlin, and Spring Boot backend engineering with event-driven microservices, Kafka, and Kubernetes/OpenShift delivery for Dutch energy-sector data infrastructure.
+- **Software Consultant, FreshMinds** (2025 to present), currently **DevOps Engineer at Energie Data Services Nederland (EDSN):** Java, Kotlin, and Spring Boot backend engineering with event-driven microservices, Kafka, and Kubernetes/OpenShift delivery for Dutch energy-sector data infrastructure.
 - **Software Engineer, Politie Nederland** (2023 to 2025): Java and Spring applications, REST APIs, automated testing, and internal engineering tooling.
 - **Independent / Freelance Software Engineer:** End-to-end production platforms across healthcare, retail, construction, automotive, and hospitality (Kotlin/Spring, .NET, PHP, TypeScript, Cloudflare Workers, relational and document databases, and containerized cloud deployments).
 
