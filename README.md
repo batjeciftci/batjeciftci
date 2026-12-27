@@ -41,7 +41,7 @@ I architect and build event-driven backend systems in Java and Kotlin, cloud-nat
 
 - **Certified Kubernetes Application Developer (CKAD)**
 - **DevOps Certification**
-- **Avans Hogeschool** (2023 to 2025)
+- **Avans Hogeschool**
 
 ## Links
 
