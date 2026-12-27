@@ -2,11 +2,11 @@
 
 # Batuhan Ciftci
 
-**Software Consultant at FreshMinds (assigned to EDSN) · Creator of OpenXCloud**
+**Software Consultant · Backend & Cloud Architecture · FreshMinds (assigned to EDSN) · Creator of OpenXCloud**
 
 ![CKAD Certified](https://img.shields.io/badge/CKAD-Certified_Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![DevOps Certified](https://img.shields.io/badge/DevOps-Certified-24292F?style=flat-square) [![OpenXCloud](https://img.shields.io/github/stars/batjeciftci/openxcloud?style=flat-square&label=OpenXCloud&logo=github&color=107C10)](https://github.com/batjeciftci/openxcloud) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Batuhan_Ciftci-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/batuhan-ciftci-452bb8143/)
 
-I design and build event-driven backend systems in Java and Kotlin, cloud-native Kubernetes platforms, native C++17 apps for smart TVs, and end-to-end web platforms for clients. Most commercial work is private; flagship systems work is open source.
+I architect and build event-driven backend systems in Java and Kotlin, cloud-native Kubernetes platforms, native C++17 apps for smart TVs, and end-to-end web platforms for clients. Focus areas: hexagonal architecture, Domain-Driven Design (DDD), event-driven microservices, and cross-platform native systems. Most commercial work is private; flagship systems work is open source.
 
 ## Featured Open Source
 
