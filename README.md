@@ -6,7 +6,7 @@
 
 ![CKAD Certified](https://img.shields.io/badge/CKAD-Certified_Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white) ![DevOps Certified](https://img.shields.io/badge/DevOps-Certified-24292F?style=flat-square) [![OpenXCloud](https://img.shields.io/github/stars/batjeciftci/openxcloud?style=flat-square&label=OpenXCloud&logo=github&color=107C10)](https://github.com/batjeciftci/openxcloud) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Batuhan_Ciftci-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/batuhan-ciftci-452bb8143/)
 
-I architect and build event-driven backend systems in Java and Kotlin, cloud-native Kubernetes platforms, native C++17 apps for smart TVs, and end-to-end web platforms for clients. Focus areas: hexagonal architecture, Domain-Driven Design (DDD), event-driven microservices, and cross-platform native systems. Most commercial work is private; flagship systems work is open source.
+I architect and build event-driven backend systems in Java and Kotlin, cloud-native Kubernetes platforms, native C++17 apps for smart TVs, and end-to-end web platforms for clients. Focus areas: hexagonal architecture, Domain-Driven Design (DDD), event-driven microservices, and cross-platform native systems. Most commercial and private work is closed source and spans a broader range of languages, infrastructure, and tooling; flagship systems work is open source.
 
 <br clear="right"/>
 
@@ -29,6 +29,8 @@ I architect and build event-driven backend systems in Java and Kotlin, cloud-nat
 - **Multi-agent DevOps & workflow tooling (personal):** Autonomous agent orchestration, GitLab/GitHub CI/CD automation, MCP integrations, and Python/Telegram control gateways.
 
 ## Core Stack
+
+*Highlights from recent enterprise, freelance, and personal projects; private work spans additional languages, cloud services, and tooling.*
 
 - **Backend & Architecture:** Java, Kotlin, Spring Boot, Spring Modulith, Microservices, Event-Driven Architecture, DDD, Apache Kafka, C#/.NET, TypeScript/Node.js (Hono, Fastify), REST, GraphQL, PostgreSQL, MongoDB, SQL Server, SQLite
 - **Cloud, Kubernetes & DevOps:** Kubernetes, Red Hat OpenShift, Rancher, AWS, Terraform, Argo CD, Docker, Podman, Cloudflare (Workers, Pages), Hetzner Cloud, GitHub Actions, GitLab CI, SonarQube, JUnit, Testcontainers, Playwright, Vitest, pytest
