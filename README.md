@@ -2,7 +2,7 @@
 
 # Batuhan Ciftci
 
-**Software Engineer (CKAD) · Consultant at FreshMinds (assigned to EDSN) · Creator of OpenXCloud**
+**Software Consultant (CKAD) at FreshMinds (assigned to EDSN) · Creator of OpenXCloud**
 
 I design and build event-driven backend systems in Java and Kotlin, cloud-native Kubernetes platforms, native C++17 apps for smart TVs, and end-to-end web platforms for clients. Most commercial work is private; flagship systems work is open source.
 
